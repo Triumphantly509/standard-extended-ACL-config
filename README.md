@@ -3,5 +3,5 @@
 
 EXTENDED ACL configuration
 <div>
-  <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/6f99267c-471b-425a-8592-4c6e1aab6348" />
+  <img width="1312" height="652" alt="image" src="https://github.com/user-attachments/assets/d6d59968-1a8a-4ccd-843c-1afdada26846" />
 </div>
