@@ -1,5 +1,16 @@
 # standard-extended-ACL-config
 
+- STANDARD ACL configuration
+
+  <div>
+    <img width="1357" height="600" alt="image" src="https://github.com/user-attachments/assets/7ada5cf6-52c5-4392-b0a3-95d09ee4979e" />
+  </div>
+
+- Configuration
+
+<div>
+  <img width="567" height="142" alt="image" src="https://github.com/user-attachments/assets/dfb3bba8-ec3a-4bd5-a442-57857570f5c6" />
+</div>
 
 - EXTENDED ACL configuration
 
